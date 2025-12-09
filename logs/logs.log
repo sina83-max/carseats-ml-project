@@ -1,0 +1,21 @@
+2025-12-09 12:13:56.935 | INFO     | __main__:train_regression_tree:21 - Loaded dataset with the shape (400, 11)
+2025-12-09 12:13:56.937 | INFO     | __main__:train_regression_tree:25 - Preprocessing complete
+2025-12-09 12:13:56.939 | INFO     | __main__:train_regression_tree:35 - Training set: (280, 10), test set: (120, 10)
+2025-12-09 12:13:56.943 | INFO     | __main__:train_regression_tree:40 - Regression tree trained
+2025-12-09 12:13:56.945 | INFO     | __main__:train_regression_tree:45 - Model saved to models/tree_model.joblib
+2025-12-09 12:13:56.946 | INFO     | __main__:train_regression_tree:50 - Test MSE: 6.0935
+2025-12-09 12:14:06.381 | INFO     | __main__:train_regression_tree:59 - Tree Plot saved to reports/figures/full_tree.png
+2025-12-09 12:17:40.681 | INFO     | __main__:train_regression_tree:21 - Loaded dataset with the shape (400, 11)
+2025-12-09 12:17:40.683 | INFO     | __main__:train_regression_tree:25 - Preprocessing complete
+2025-12-09 12:17:40.686 | INFO     | __main__:train_regression_tree:35 - Training set: (280, 10), test set: (120, 10)
+2025-12-09 12:17:40.690 | INFO     | __main__:train_regression_tree:40 - Regression tree trained
+2025-12-09 12:17:40.691 | INFO     | __main__:train_regression_tree:45 - Model saved to models/tree_model.joblib
+2025-12-09 12:17:40.693 | INFO     | __main__:train_regression_tree:50 - Test MSE: 6.0935
+2025-12-09 12:17:49.904 | INFO     | __main__:train_regression_tree:59 - Tree Plot saved to ../reports/figures/full_tree.png
+2025-12-09 12:21:47.311 | INFO     | __main__:train_regression_tree:21 - Loaded dataset with the shape (400, 11)
+2025-12-09 12:21:47.312 | INFO     | __main__:train_regression_tree:25 - Preprocessing complete
+2025-12-09 12:21:47.314 | INFO     | __main__:train_regression_tree:35 - Training set: (280, 10), test set: (120, 10)
+2025-12-09 12:21:47.318 | INFO     | __main__:train_regression_tree:40 - Regression tree trained
+2025-12-09 12:21:47.319 | INFO     | __main__:train_regression_tree:45 - Model saved to models/tree_model.joblib
+2025-12-09 12:21:47.321 | INFO     | __main__:train_regression_tree:50 - Test MSE: 6.0935
+2025-12-09 12:21:55.962 | INFO     | __main__:train_regression_tree:59 - Tree Plot saved to ../reports/figures/full_tree.png
